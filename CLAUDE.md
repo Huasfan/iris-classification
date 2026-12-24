@@ -1,0 +1,1 @@
+Never add code comments unless explaining a non-obvious browser quirk or security reason. Prefer deleting comments over adding them.
